@@ -1,0 +1,9 @@
+[mcp_servers.agy]
+command = "node"
+args = ["@AGY_SERVER@"]
+
+[mcp_servers.grok]
+command = "npx"
+startup_timeout_sec = 120
+args = ["-y", "github:libraz/grok-mcp#150444589fd2c8969454c875cc26ed5997d68c21"]
+env = { XAI_BACKEND = "cli" }

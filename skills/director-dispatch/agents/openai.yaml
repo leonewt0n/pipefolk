@@ -1,0 +1,3 @@
+interface:
+  display_name: "Director Dispatch"
+  short_description: "Coordinate parallel work and recover failed tasks"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Director State"
+  short_description: "Track project decisions and resume long tasks"

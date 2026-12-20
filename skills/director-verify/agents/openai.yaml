@@ -1,0 +1,3 @@
+interface:
+  display_name: "Director Verify"
+  short_description: "Review integrated changes and verify outcomes"
